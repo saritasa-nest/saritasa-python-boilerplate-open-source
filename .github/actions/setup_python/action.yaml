@@ -18,7 +18,7 @@ runs:
   steps:
     - name: Install uv
       id: setup-uv
-      uses: astral-sh/setup-uv@v7
+      uses: astral-sh/setup-uv@v10.4.2
       with:
         enable-cache: true
         python-version: ${{ inputs.version }}
